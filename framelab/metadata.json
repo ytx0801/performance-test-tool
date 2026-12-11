@@ -1,0 +1,6 @@
+{
+  "name": "FrameLab",
+  "description": "游戏性能测试与实时悬浮窗监控工具，支持FPS帧率、温度、CPU、GPU、内存与功耗监控及测试报告生成。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

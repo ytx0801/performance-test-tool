@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">FrameLab</string>
+    <string name="notification_channel_name">游戏性能监控服务</string>
+    <string name="notification_channel_desc">显示实时性能悬浮窗并在后台持续采集帧率、温度、CPU与GPU指标</string>
+    <string name="overlay_permission_title">需要悬浮窗权限</string>
+    <string name="overlay_permission_desc">开启悬浮窗权限后，可在游戏界面上层实时查看 FPS、温度、CPU 和 GPU 数据并随时开始/结束测试。</string>
+</resources>
